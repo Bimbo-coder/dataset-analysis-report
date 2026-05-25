@@ -1,0 +1,172 @@
+Dataset Analysis Report
+
+Overview
+
+The dataset contains 1,200 records and 14 columns related to customer orders, products, payments, and sales transactions.
+
+Columns in the dataset include:
+
+OrderID
+
+Date
+
+CustomerID
+
+Product
+
+Quantity
+
+UnitPrice
+
+PaymentMethod
+
+OrderStatus
+
+ItemsInCart
+
+CouponCode
+
+ReferralSource
+
+TotalPrice
+
+
+
+---
+
+1. Basic Statistics
+
+Numerical Summary
+
+Column	Count	Mean	Median	Minimum	Maximum
+
+Quantity	1200	2.95	3	1	5
+UnitPrice	1200	356.41	364.21	11.39	699.93
+ItemsInCart	1200	5.49	5	1	10
+TotalPrice	1200	1053.97	823.62	11.39	3456.40
+
+
+Interpretation
+
+The average order quantity is approximately 3 items per order.
+
+Average product unit price is 356.41.
+
+The average total transaction value is 1053.97.
+
+Some transactions reached as high as 3456.40, showing the presence of high-value purchases.
+
+
+
+---
+
+2. Trends Identified
+
+Monthly Sales Trend
+
+Sales varied across different months.
+
+The highest monthly sales occurred in June 2024 with a total revenue of approximately 68,068.54.
+
+Sales activity remained relatively consistent throughout the dataset.
+
+
+Product Performance
+
+Top-performing products based on total sales revenue:
+
+Product	Total Sales
+
+Chair	195,620.11
+Printer	195,612.61
+Laptop	192,126.56
+Tablet	186,568.95
+Monitor	175,651.41
+
+
+Observation
+
+Chairs and Printers generated the highest revenue.
+
+Electronics and office-related products performed strongly overall.
+
+
+
+---
+
+3. Order Status Distribution
+
+Order Status	Count
+
+Cancelled	250
+Returned	247
+Pending	237
+Shipped	235
+Delivered	231
+
+
+Observation
+
+Cancelled orders were slightly higher than delivered orders.
+
+Returned orders were also relatively high, which may indicate customer satisfaction or logistics issues.
+
+
+
+---
+
+4. Outlier Detection
+
+Outliers were identified using the Interquartile Range (IQR) method on the TotalPrice column.
+
+Findings
+
+8 transactions were identified as outliers.
+
+These transactions had unusually high total purchase values above approximately 3330.41.
+
+
+Interpretation
+
+Outliers may represent bulk purchases or premium product combinations.
+
+These records should be reviewed separately during business analysis.
+
+
+
+---
+
+5. Key Observations
+
+1. The dataset is complete with minimal missing values except in the CouponCode column.
+
+
+2. Revenue distribution shows moderate variation with some high-value transactions.
+
+
+3. Product sales are fairly balanced, though Chairs and Printers performed best.
+
+
+4. Customer order outcomes show a significant number of cancellations and returns.
+
+
+5. Sales trends suggest stable business activity over time.
+
+
+
+
+---
+
+Conclusion
+
+The dataset reveals stable sales performance with strong contributions from electronics and office products. While revenue levels are healthy overall, the business may need to investigate the high number of cancelled and returned orders to improve customer satisfaction and operational efficiency.
+
+The analysis successfully:
+
+Calculated descriptive statistics
+
+Identified sales trends
+
+Detected outliers
+
+Summarized important business insights
